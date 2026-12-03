@@ -233,7 +233,7 @@ export default function Hero() {
         <div className="stats-row" style={{ display: 'flex', gap: '1rem' }}>
           {[
             { num: '3+', label: 'Años' },
-            { num: '6+', label: 'Proyectos' },
+            { num: '7+', label: 'Proyectos' },
             { num: 'PY', label: 'Paraguay' },
           ].map(({ num, label }) => (
             <div
