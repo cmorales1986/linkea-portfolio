@@ -69,6 +69,17 @@ const projects = [
     link: "#",
     linkLabel: "En proceso →",
   },
+  {
+    num: "07",
+    featured: false,
+    status: "done",
+    statusLabel: "Realizado · Oder S.A.",
+    name: "Oder S.A.",
+    desc: "Sitio institucional para empresa de obras civiles, viales y máquinas pesadas con más de 35 años de trayectoria. Escena interactiva con scroll, mapa de obras en SVG, formulario de consulta por WhatsApp y SEO técnico completo.",
+    tech: ["HTML5", "CSS3", "JavaScript", "SVG", "SEO", "Vercel"],
+    link: "https://oder.com.py",
+    linkLabel: "Ver sitio →",
+  },
 ];
 
 const statusStyles: Record<
